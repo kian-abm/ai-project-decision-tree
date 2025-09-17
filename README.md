@@ -1,41 +1,40 @@
 # AI Project – Decision Tree Aggregation
 
 ## 📌 Description
-Ce projet, réalisé dans le cadre de la Licence 3 Informatique (parcours **Intelligence Artificielle**) à l’Université de Strasbourg, explore la **construction et l’agrégation d’arbres de décision** pour la classification supervisée.  
-L’objectif est d’analyser comment la combinaison de plusieurs arbres peut améliorer la précision et la robustesse par rapport à un modèle unique.
+This project, carried out as part of the 3rd-year Computer Science program (specialization in **Artificial Intelligence**) at the University of Strasbourg, explores **decision tree construction and aggregation** for supervised classification.  
+The goal is to analyze how combining multiple trees can improve accuracy and robustness compared to a single model.
 
-## 📁 Contenu du dépôt
-- **`decisiontree.py`** : implémentation en Python d’un arbre de décision et des fonctions associées.  
-- **`decisiontree-main.ipynb`** : notebook Jupyter contenant les analyses de performance, les comparaisons entre un seul arbre et des ensembles de plusieurs arbres, ainsi que des visualisations (précision, matrices de confusion, votes, etc.).  
-- **Rapport PDF** : document détaillant la méthodologie, les résultats expérimentaux et les conclusions.
+## 📁 Repository Contents
+- **`decisiontree.py`**: Python implementation of a decision tree and associated functions.  
+- **`decisiontree-main.ipynb`**: Jupyter notebook containing performance analyses, comparisons between a single tree and ensembles of multiple trees, as well as visualizations (accuracy, confusion matrices, votes, etc.).  
+- **PDF Report**: document detailing the methodology, experimental results, and conclusions.
 
-## 🚀 Fonctionnalités principales
-- Construction d’arbres de décision inspirés du principe CART.  
-- Expérimentations avec **1 arbre** puis **plusieurs arbres agrégés**.  
-- Agrégation des prédictions via **vote majoritaire** et **vote pondéré**.  
-- Évaluation des performances (précision, matrices de confusion, analyse des votes).
+## 🚀 Main Features
+- Decision tree construction inspired by the CART principle.  
+- Experiments with **1 tree** and **multiple aggregated trees**.  
+- Prediction aggregation using **majority vote** and **weighted vote**.  
+- Performance evaluation (accuracy, confusion matrices, vote analysis).
 
-## 💡 Compétences développées
-
-- Programmation **Python**  
-- **Machine Learning** : classification et agrégation de modèles  
-- Évaluation de modèles (précision, matrices de confusion)  
-- Analyse de données et visualisation  
-- Rédaction scientifique et travail collaboratif  
+## 💡 Skills Developed
+- **Python** programming  
+- **Machine Learning**: model classification and aggregation  
+- Model evaluation (accuracy, confusion matrices)  
+- Data analysis and visualization  
+- Scientific writing and collaborative work  
 
 ---
 
-## 👥 Auteurs et remerciements
+## 👥 Authors and Acknowledgements
 
-Projet réalisé par :  
+Project completed by:  
 - **Tingting**  
 - **Anita**  
 - **Kian**
 
-Nous remercions chaleureusement nos encadrantes, **Anne Jeannin-Girardon** et **Manel Meftah**, pour leurs conseils et leur accompagnement tout au long de ce projet.
+We warmly thank our supervisors, **Anne Jeannin-Girardon** and **Manel Meftah**, for their guidance and support throughout the project.
 
 ---
 
-## 📄 Licence
+## 📄 License
 
-Projet partagé à des fins pédagogiques. Merci de citer les auteurs si vous le réutilisez dans un cadre académique.
+Project shared for educational purposes. Please credit the authors if you reuse it in an academic context.
